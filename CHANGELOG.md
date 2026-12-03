@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.7.1](https://github.com/fleetyards/sync/compare/v1.7.0...v1.7.1) (2026-12-03)
+
+
+### Chores
+
+* **deps-dev:** bump vitest from 5.1.0 to 5.1.1 ([#184](https://github.com/fleetyards/sync/issues/184)) ([1479330](https://github.com/fleetyards/sync/commit/14793307e0ce04f02a6584195326385572b08c31))
+* **deps:** bump vue from 3.5.45 to 3.5.46 ([#185](https://github.com/fleetyards/sync/issues/185)) ([0fe69c7](https://github.com/fleetyards/sync/commit/0fe69c7fa26af07711071bcff7b18c8289c91c17))
+
 ## [1.7.0](https://github.com/fleetyards/sync/compare/v1.6.0...v1.7.0) (2026-11-19)
 
 
