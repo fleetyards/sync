@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.7.1](https://github.com/fleetyards/sync/compare/v1.7.0...v1.7.1) (2026-12-29)
+
+
+### Chores
+
+* **deps-dev:** bump vitest from 5.1.0 to 5.1.1 ([#184](https://github.com/fleetyards/sync/issues/184)) ([1479330](https://github.com/fleetyards/sync/commit/14793307e0ce04f02a6584195326385572b08c31))
+* **deps-dev:** bump vitest from 5.1.1 to 5.1.2 ([#187](https://github.com/fleetyards/sync/issues/187)) ([8db8bda](https://github.com/fleetyards/sync/commit/8db8bda9ef185e6ebafb77fb5e8a27954f3d8605))
+* **deps-dev:** bump vue-tsc from 3.3.14 to 3.4.5 ([#192](https://github.com/fleetyards/sync/issues/192)) ([87ab657](https://github.com/fleetyards/sync/commit/87ab657649240f92d8c98fdafea6649b4c4994d8))
+* **deps:** bump the npm_and_yarn group across 1 directory with 3 updates ([#194](https://github.com/fleetyards/sync/issues/194)) ([b78f6d0](https://github.com/fleetyards/sync/commit/b78f6d0a24a85d52aa80d494fa7f789b208653bb))
+* **deps:** bump vue from 3.5.45 to 3.5.46 ([#185](https://github.com/fleetyards/sync/issues/185)) ([0fe69c7](https://github.com/fleetyards/sync/commit/0fe69c7fa26af07711071bcff7b18c8289c91c17))
+* **deps:** bump vue from 3.5.46 to 3.5.48 ([#191](https://github.com/fleetyards/sync/issues/191)) ([ba99abb](https://github.com/fleetyards/sync/commit/ba99abb56a6dee8805f858e4962980a8c8a4cfd2))
+
 ## [1.7.0](https://github.com/fleetyards/sync/compare/v1.6.0...v1.7.0) (2026-11-19)
 
 
